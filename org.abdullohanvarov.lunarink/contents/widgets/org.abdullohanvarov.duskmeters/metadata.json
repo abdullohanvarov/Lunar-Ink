@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "org.abdullohanvarov.duskmeters",
+    "Name": "Dusk System",
+    "Icon": "utilities-system-monitor",
+    "Category": "Utilities",
+    "License": "MIT",
+    "Version": "1.1.0",
+    "Authors": [
+      {
+        "Name": "Abdulloh Anvarov",
+        "Website": "https://github.com/abdullohanvarov"
+      }
+    ]
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

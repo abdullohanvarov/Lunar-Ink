@@ -1,0 +1,12 @@
+[Icon Theme]
+Name=Lunar Ink Dark
+Comment=Papirus launcher selection for Lunar Ink
+Inherits=Papirus-Dark,breeze-dark,hicolor
+Directories=apps
+
+[apps]
+Context=Applications
+Size=48
+Type=Scalable
+MinSize=16
+MaxSize=256

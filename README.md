@@ -1,39 +1,37 @@
-# Lunar Ink by mooncat
+# Lunar Ink 1.1.0
 
-![Lunar Ink title card](org.mooncat.lunarink/contents/previews/preview.png)
+A twilight desktop for KDE Plasma 6 by [Abdulloh Anvarov](https://github.com/abdullohanvarov).
 
-A Plasma 6 Global Theme with a slim top bar, a centered clock, media controls, a floating dock and three desktop widgets. The public edition uses the system wallpaper, Breeze icons and generic pinned apps. The optional companion adds a lavender color scheme and matching tray styling.
+![Lunar Ink on a fresh Plasma profile](org.abdullohanvarov.lunarink/contents/previews/preview.png)
 
-## Install
+## Apply the desktop
 
-Install the Global Theme archive from KDE Store. For the complete setup run this command **before** selecting Desktop Layout in System Settings.
+1. Open **System Settings → Colors & Themes → Global Theme → Get New Global Themes**. Search for [Lunar Ink](https://store.kde.org/p/2385049/) and install it with its dependencies.
+2. Select Lunar Ink and check **Appearance** and **Desktop Layout**. Applying the layout replaces your panels and desktop widgets. Save any custom layout you want to keep first.
+3. Apply. The layout handles local widget and artwork registration automatically. No terminal or administrator access is needed for the desktop.
 
-```sh
-bash "${XDG_DATA_HOME:-$HOME/.local/share}/plasma/look-and-feel/org.mooncat.lunarink/contents/setup/install.sh"
-```
+Upgrading from 1.0.x? The package ID changed to org.abdullohanvarov.lunarink. Switch to Breeze and remove the previous theme in Settings if both copies appear.
 
-From a checkout of this repository, run the following command instead.
+## What you get
 
-```sh
-bash org.mooncat.lunarink/contents/setup/install.sh
-```
+- A mountain lake at dusk, lavender colors, a centered calendar, weather and CPU/RAM meters.
+- A slim top panel with Files, Notes, Chat, screen translation, image search, centered clock and a compact tray. Media controls appear with compatible players.
+- A floating dock that chooses launchers from installed applications. Bundled Papirus icons cover common launchers. Other icons use Papirus Dark when available or Breeze.
+- KDE downloads Panel Colorizer, WhiteSur cursors and Catppuccin Mocha Modern window borders during installation. Internet access and compatible KDE Store providers are required. Extra blur depends on the optional native Panel Colorizer plugin.
 
-Run as your desktop user. The installer backs up affected settings under ~/.local/state/lunar-ink, installs widgets and launchers, and updates the top panel tray or the only existing tray. It may restart Plasma Shell. On other sessions sign out and back in. Select **Lunar Ink** in Global Theme settings and enable **Desktop Layout** to replace your current panels and widgets. You can also append `layout` to the installer command and confirm the replacement in the terminal. With no companion, the theme uses Breeze Dark and standard Plasma spacers and omits unavailable widgets.
+Tested with a fresh user profile on Plasma 6.3.6 at 1920 × 1080, including a shell restart. Applications, hardware indicators, fonts and screen geometry vary by system.
 
-To recover previous settings, log out of Plasma and restore the affected configuration files from the timestamped backup's config directory to ~/.config. Restore replaced packages from data to ~/.local/share. Review installed.txt before removing files because some components may be shared.
+## Local setup and privacy
 
-## Compatibility and privacy
+The layout uses KDE's kpackagetool6 to install nine bundled applets for your user and Python 3 to link the icons and color scheme into your local data directory. Existing files are preserved. Switching themes leaves these widgets installed. The desktop expects a standard Plasma 6 installation with Plasma5Support and Python 3.
 
-- Target environment is Plasma 6.3.6 on Debian 13, 1920×1080. A different tray or battery applet version may skip the overrides. The media spacer uses Plasma's private MPRIS API. Panel Colorizer is optional.
-- Notes writes to ~/Documents/Notes. Chat uses KDE Wallet and your own provider keys. It sends prompts and recent context to the provider you choose. The widgets share any existing Dusk preferences on this computer.
-- Screen Translate recognizes selected text locally with Tesseract and sends the text to Gemini. Search Screen sends the selected image to Google Lens using Firefox. Weather requests the default London forecast from Open-Meteo. Edit the weather widget's main.qml to change the city and coordinates.
-- For all screen tools and Chat, install Python 3 with requests, dbus and PyQt6, KDE Wallet, Spectacle, Firefox, gtk-launch, systemd-run, flock and Tesseract with eng, rus and uzb data. The shell widgets also use Plasma 5 support QML, KDE syntax highlighting and system monitor sensors.
+No personal notes, passwords or API keys are included. Weather queries Open-Meteo for the configured location (London by default). Chat uses your provider account and KWallet and sends the conversation context to the selected provider. Screen translation uses Spectacle and local Tesseract OCR, then sends recognized text to Gemini using your Chat credentials. These optional tools need Python Requests and D-Bus bindings. Translation also needs PyQt6 and Tesseract language data for English, Russian and Uzbek. Image search sends the selected region to Google Lens on request.
 
-## Credits and licenses
+## Credits and licensing
 
-Design and integration by mooncat. The layout and installer are GPL-3.0-or-later. See [license files and component sources](org.mooncat.lunarink/contents/setup/). Dusk and Lunar widgets carry MIT metadata. The theme grew out of a desktop originally configured with jomada's Nothing. Its assets are not bundled.
+The layout grew out of a customization of jomada's Nothing theme. Lunar Ink uses new AI-generated wallpaper and logo artwork. The theme is GPL-3.0-or-later. See the license files under contents for component terms.
 
-- [Catppuccin KDE](https://github.com/catppuccin/kde) provides the Mocha Lavender palette under MIT. The scheme has been renamed for this package.
-- [KDE Plasma Workspace](https://invent.kde.org/plasma/plasma-workspace/-/tree/v6.3.6/applets) provides the tray and battery sources. Changes add compact rounded icons, separators, a battery indicator and an arrow controlled by a per-tray preference. Original copyright and LGPL notices remain in the source.
-- [KDE Plasma Desktop](https://invent.kde.org/plasma/plasma-desktop/-/tree/v6.3.6/applets/panelspacer) provides Marco Martin's spacer, adapted to host the media controls. See its SPDX notice and GPL text.
-- [Panel Colorizer by Luis Bocanegra](https://github.com/luisbocanegra/plasma-panel-colorizer) is detected when installed separately.
+- [Plasma panel spacer](https://invent.kde.org/plasma/plasma-desktop/-/tree/v6.3.6/applets/panelspacer) by Marco Martin and KDE contributors, adapted for the tray.
+- [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) by Papirus Development Team, selected launcher icons under GPLv3.
+- [Catppuccin KDE](https://github.com/catppuccin/kde), Mocha Lavender colors under MIT.
+- Dependencies from KDE Store include [Panel Colorizer](https://store.kde.org/p/2130967/) by luisbocanegra, [WhiteSur](https://store.kde.org/p/1411743/) by vinceliuice and [Catppuccin Aurorae](https://store.kde.org/p/2135229/).

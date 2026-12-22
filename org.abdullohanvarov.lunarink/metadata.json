@@ -1,0 +1,23 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Id": "org.abdullohanvarov.lunarink",
+    "Name": "Lunar Ink",
+    "Authors": [
+      {
+        "Name": "Abdulloh Anvarov",
+        "Website": "https://github.com/abdullohanvarov"
+      }
+    ],
+    "Website": "https://github.com/abdullohanvarov/Lunar-Ink",
+    "Description": "Twilight desktop by abdullohanvarov. Desktop Layout registers nine bundled widgets, icons and colors for your account.",
+    "Version": "1.1.0",
+    "License": "GPL-3.0-or-later"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-KPackage-Dependencies": [
+    "kns://plasmoids.knsrc/api.kde-look.org/2130967",
+    "kns://xcursor.knsrc/api.kde-look.org/1411743",
+    "kns://aurorae.knsrc/api.kde-look.org/2135229"
+  ]
+}
