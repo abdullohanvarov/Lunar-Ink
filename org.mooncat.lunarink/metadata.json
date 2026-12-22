@@ -1,0 +1,7 @@
+{
+ "KPackageStructure":"Plasma/LookAndFeel",
+ "KPlugin":{"Id":"org.mooncat.lunarink","Name":"Lunar Ink","Authors":[{"Name":"mooncat"}],
+ "Description":"Lavender on charcoal with a floating dock, desktop monitors and Dusk panel tools. Run contents/setup/install.sh for the complete layout and tray.",
+ "Version":"1.0.2","License":"GPL-3.0-or-later"},
+ "X-Plasma-API-Minimum-Version":"6.0"
+}

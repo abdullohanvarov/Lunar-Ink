@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Lunar Ink Search Screen
+Comment=Send a selected rectangle to Google Lens and open results in Firefox
+Keywords=Lens;Screenshot;Image;Visual;Circle;Google;
+Exec=/usr/bin/python3 -I "@DATA@/org.mooncat.lunarink/search.py"
+Icon=edit-find
+Terminal=false
+Categories=Utility;
+StartupNotify=false

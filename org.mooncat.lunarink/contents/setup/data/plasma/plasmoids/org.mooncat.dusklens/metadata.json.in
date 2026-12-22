@@ -1,0 +1,13 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "org.mooncat.dusklens",
+    "Name": "Search Screen",
+    "Description": "Search a selected area with Google Lens",
+    "Icon": "edit-find",
+    "Category": "Utilities",
+    "License": "MIT",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

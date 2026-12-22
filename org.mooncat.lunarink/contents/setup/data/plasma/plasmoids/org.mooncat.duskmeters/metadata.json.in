@@ -1,0 +1,12 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "org.mooncat.duskmeters",
+    "Name": "Dusk System",
+    "Icon": "utilities-system-monitor",
+    "Category": "Utilities",
+    "License": "MIT",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

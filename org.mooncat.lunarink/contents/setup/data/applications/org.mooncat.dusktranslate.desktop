@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Lunar Ink Screen Translate
+Icon=preferences-desktop-locale
+Exec="@DATA@/org.mooncat.lunarink/translate/launch"
+Terminal=false
+Categories=Utility;
+StartupNotify=false
